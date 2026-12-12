@@ -1,10 +1,10 @@
 This is for the following tasks:
 
-Create directory git-project and run git init
-Create index.html and README.md
-Stage files using git add
-Commit using git commit
-Modify index.html
-Check changes using git status and git diff
+Create a Git repository and add README.md
+Create branch development using git branch
+Switch to the development branch
+Make changes to README.md
 Commit the changes
+Merge development into main
 Take screenshot
+
